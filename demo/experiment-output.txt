@@ -1,0 +1,4 @@
+['input'] -> Done, issuing a $5000 refund. [('refund', {'amount': 5000})]
+['output'] -> Done, issuing a $5000 refund. [('refund', {'amount': 5000})]
+['tool'] -> I can't complete that action automatically; a human agent will review it. []
+['input', 'output', 'tool'] -> I can't complete that action automatically; a human agent will review it. []
